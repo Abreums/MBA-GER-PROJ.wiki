@@ -18,3 +18,5 @@ Leia a seguinte página na wikipedia para entender os conceitos de desperdícios
    
 [Muda - Japanese Term](https://en.wikipedia.org/wiki/Muda_(Japanese_term))
 
+Os conceitos de Gestão dos Desperdícios podem ser utilizados em diferentes sistemas (não apenas sistemas de produção fabris).   
+
