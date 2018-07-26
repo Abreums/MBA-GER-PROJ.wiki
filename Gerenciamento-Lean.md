@@ -10,7 +10,24 @@ Neste módulo vamos conhecer uma abordagem diferente, baseada na Gestão da Qual
 Esta abordagem abarca várias técnicas, criadas em diferentes situações e com vários nomes: Kaizen, Lean-Management, Método Toyota de Produção, Kanban, Agile, etc. Cada uma delas demandaria uma disciplina própria.    
 O objetivo aqui é apresentar os principais conceitos transversais a estas téncias.   
 
-Observação: ao contrário de muitas abordagens, consideramos que os conceitos apresentados no primeiro módulo e os que serão apresentados no segundo módulo não são exclusivos, nem divergentes. A abordagem procurará mostrar que tratam de conceitos complementares, cuja melhor aplicação depende do contexto, podendo em muitos casos serem usados em conjunto.   
+Conteúdo Programático
+1) Conceitos de Gerenciamento Lean
+2) Conceitos de Gerenciamento de Comunidades
+3) Gerenciamento da Comunicação
+4) Gerenciamento da Qualidade
+
+
+
+O treinamento está organizado em 2 exercícios preparatórios, 1 dinâmica, e 1 sessão de discussões:
+Antes da sessão online:
+- (15min) Exercício Preparatório 1: Método Toyota de Produção - Os desperdícios mapeados por Taiichi Ohno
+- (30min) Exercício Preparatório 2: Conceitos básicos de Kanban
+Sessão online:
+- (1h) Dinâmica: Gerenciamento de comunidades - uso de ferramentas de colaboração para gerenciamento do trabalho.
+- (30min):Discussões sobre a dinâmica
+Após sessão online:
+- 2a. parte da dinâmica: Após implementações da melhoria nos processos
+- Apresentação individual de análise dos resultados obtidos.
 
 ## Conceito número 1 - Desperdícios   
    
